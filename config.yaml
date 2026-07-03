@@ -1,0 +1,37 @@
+apps:
+  chrome:
+    windows: "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    linux: "google-chrome"
+    mac: "Google Chrome"
+  notepad:
+    windows: "notepad.exe"
+    linux: "gedit"
+    mac: "TextEdit"
+  calculator:
+    windows: "calc.exe"
+    linux: "gnome-calculator"
+    mac: "Calculator"
+  paint:
+    windows: "mspaint.exe"
+  explorer:
+    windows: "explorer.exe"
+  youtube:
+    windows: "https://www.youtube.com"
+    linux: "https://www.youtube.com"
+    mac: "https://www.youtube.com"
+  whatsapp:
+    windows: "https://web.whatsapp.com"
+    linux: "https://web.whatsapp.com"
+    mac: "https://web.whatsapp.com"
+  spotify:
+    windows: "spotify.exe"
+    linux: "spotify"
+    mac: "Spotify"
+
+settings:
+  whisper_model: "tiny"      # tiny, base, small
+  device: "cpu"              # cpu, cuda
+  compute_type: "float32"    # float32, int8
+  vad_threshold: 0.015       # RMS energy threshold for speech detection
+  silence_duration: 1.2      # Silence duration in seconds before splitting a phrase
+  tts_rate: 175              # Speed of text-to-speech confirmation (words per minute)
